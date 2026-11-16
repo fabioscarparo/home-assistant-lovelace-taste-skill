@@ -104,7 +104,7 @@ Home Assistant theme.
       <b><a href="https://github.com/k-the-hidden-hero/bticino_intercom">BTicino Intercom</a></b>, coming soon<br>
       A Classe 100X card for the BTicino Intercom integration, featuring WebRTC video and two-way
       audio, a call log and a door button. Its interface is designed to sit naturally alongside
-      Home Assistant's native cards. The implementation is currently under review in the
+      Home Assistant's native cards. The card is now included in the latest release, following its addition through the
       integration's <a href="https://github.com/k-the-hidden-hero/bticino_ha_extras/pull/12">companion repository</a>.
     </td>
   </tr>
