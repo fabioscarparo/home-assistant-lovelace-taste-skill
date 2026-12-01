@@ -22,6 +22,9 @@ Read the reference files when you get to that part of the work:
   integration itself
 - `references/verification.md` - the mock `hass` demo page, scenarios from real data, the
   regression check between versions, README images in both themes, the release checklist
+- `references/hacs.md` - publishing in the HACS default store: `hacs.json`, validation actions,
+  the README as HACS shows it, the brand icon, the pull request, what reviewers ask for, and
+  the README after the merge
 
 ## Workflow
 
@@ -194,6 +197,14 @@ Lessons from real appliances that a mock won't show:
 - **Distribution**: a HACS plugin repository (`hacs.json` with the file name), or the card served
   by its own integration (static path plus `add_extra_js_url`, with a `?v=` that changes with the
   file), so users install one thing. Details in `references/card-api.md`.
+- **Escape every interpolated value**, in attributes as well as in text: an unescaped icon or
+  entity id in `icon="..."` lets a quote inject markup into the dashboard.
 - A release per version with short notes.
 - README images rendered from the real card in light and dark, text drawn as paths, with demo
-  data that contains nothing personal (names, IP addresses, serial numbers).
+  data that contains nothing personal (names, IP addresses, serial numbers), linked with
+  absolute URLs so they also show inside HACS.
+- **HACS default store**: the HACS action (and hassfest for an integration) passing with no
+  ignored checks, a release, then a pull request to `hacs/default`, and patience. Reviewers read
+  the code: escaping, blocking I/O on the event loop, admin-only actions, nothing private under
+  `/config/www`, no personal data in names, a license that is yours to give. After the merge the
+  README leads with the HACS search. Everything in `references/hacs.md`.

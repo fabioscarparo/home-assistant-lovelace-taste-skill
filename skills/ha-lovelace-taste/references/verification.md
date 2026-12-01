@@ -63,7 +63,7 @@ between runs.
   each, and render every scenario on each variant.
 - Include the ugly cases: entities `unavailable` forever, entities left behind by an older
   version (`restored: true`), options sorted as text, float durations, missing units, a second
-  device of the same kind.
+  device of the same kind, and names, icons and option keys with quotes and `<` in them.
 
 ## 3. Regression check: published version against working copy
 
@@ -104,12 +104,13 @@ to the reader's font and the layout shifts. Ways that hold up:
 For all of them: load Roboto with `display=block` so nothing is captured in a fallback font,
 turn on reduced motion so animations stand still, print backgrounds exactly
 (`print-color-adjust: exact`), mix scenarios and kinds of card in a wall so no two of the same
-sit side by side, and publish a pair:
+sit side by side, and publish a pair. Use absolute URLs: HACS shows the README inside Home
+Assistant, where relative paths don't resolve.
 
 ```html
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
-  <img alt="The card in a few states" src="assets/card-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OWNER/REPO/main/assets/card-dark.svg">
+  <img alt="The card in a few states" src="https://raw.githubusercontent.com/OWNER/REPO/main/assets/card-light.svg">
 </picture>
 ```
 
@@ -137,3 +138,7 @@ sit side by side, and publish a pair:
 - [ ] Regression check clean, or every difference explained.
 - [ ] Version bumped in one place, console banner shows it, release notes short.
 - [ ] Images regenerated in both themes if the look changed, with anonymous data.
+- [ ] A scenario with hostile values (a name, an icon and an option key containing `"`, `'` and
+      `<`): the markup stays intact and nothing is injected.
+- [ ] HACS action (and hassfest for an integration) passing with no ignored checks, before the
+      release is published.

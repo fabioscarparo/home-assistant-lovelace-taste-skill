@@ -136,12 +136,21 @@ the new markup with the last one and patch only the changed nodes, so focus, ope
 hover and animations survive.
 
 When the card writes markup with `innerHTML`, escape every value from states, attributes and
-config:
+config, and not only the text: values written into attributes need it most. An icon from the
+config or from `stateObj.attributes.icon` that contains a quote breaks out of `icon="..."` and
+injects markup into the dashboard. Escape icons, entity ids, option keys, colors and labels
+alike, or set such values as properties on the element after rendering:
 
 ```js
 const escapeHtml = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+// Every interpolation goes through it, in text and in attributes
+const row = (stateObj, icon, label) =>
+  `<div class="row" data-entity="${escapeHtml(stateObj.entity_id)}"><ha-icon icon="${escapeHtml(icon)}"></ha-icon>${escapeHtml(label)}</div>`;
 ```
+
+HACS reviewers read the card's code and ask for this before including it (see `hacs.md`).
 
 ## 4. Visual editor with `ha-form`
 
@@ -365,10 +374,13 @@ navigate("/_my_redirect/developer_call_service?service=my_integration.refresh");
 
 ### HACS plugin (a separate repository)
 
-- `hacs.json` with `name` and `filename` (the JS file at the root or in `dist/`), and
-  `render_readme` if wanted.
+- `hacs.json` with `name`, `filename` (the JS file at the root or in `dist/`) and
+  `homeassistant` (the oldest supported version). No `render_readme`: HACS 2 ignores it.
+- The HACS validation action on every push, passing with no ignored checks.
 - Users add it from HACS; HACS adds the dashboard resource.
 - A GitHub release per version, with short notes.
+- To be found in the HACS search without adding a custom repository, submit it to the default
+  store: checklist, pull request, review and README changes in `hacs.md`.
 
 ### Served by the integration (no second install)
 
@@ -399,3 +411,8 @@ async def async_register_card(hass: HomeAssistant) -> None:
 - `cache_headers=True` caches the file for a month: the `?v=` query must change with the file.
   A hash of the content is safer than the version, which doesn't change on every commit.
 - Extra modules load early: the registration in section 5 is required here.
+- Read files in the executor, as the hash above does: any file read on the event loop (fonts,
+  templates, time zone data) is blocking I/O, and HACS reviewers ask to move it.
+- The card's file is public code, so serving it without authentication is fine. Anything private
+  the integration writes (bills, exports) must stay out of `/config/www`, which is served at
+  `/local/` to anyone who reaches the instance. More review rules in `hacs.md`, section 3.

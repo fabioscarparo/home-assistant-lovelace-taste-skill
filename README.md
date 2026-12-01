@@ -165,6 +165,10 @@ maintaining a production-ready Lovelace card.
   interaction, visible focus indicators and reduced-motion support.
 - **Reliable registration and distribution**: custom element registration after Home Assistant
   initializes its registry, HACS packaging, or serving the card directly from its integration.
+- **Publishing in the HACS default store**: `hacs.json`, validation actions, README images and
+  buttons that work inside HACS, the submission pull request, and what reviewers ask for before
+  including a card: escaped markup, no blocking I/O, admin-only actions, no private files under
+  `/config/www`, no personal data in names and a license that is yours to give.
 - **Verification and release workflow**: a demo page with a mock `hass` object, scenarios based
   on real integration data, regression checks against the published version, screenshots in both
   themes and a release checklist.
@@ -228,6 +232,7 @@ skills/ha-lovelace-taste/
     design-tokens.md     tokens with light and dark defaults, CSS for native patterns
     card-api.md          card and editor APIs, registration, hass helpers, events, distribution
     verification.md      mock hass demo, real-data scenarios, regression checks, images, checklist
+    hacs.md              HACS default store: requirements, submission, review, README after merge
 ```
 
 The agent starts with `SKILL.md` whenever a task involves a Home Assistant card. It then
