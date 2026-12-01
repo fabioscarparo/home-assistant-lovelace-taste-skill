@@ -95,13 +95,38 @@ Home Assistant theme.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/k-the-hidden-hero/bticino_ha_extras/pull/12"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k-the-hidden-hero/bticino_ha_extras/858ed896f52ce407ca0b604c233b0a1b6cb91a47/docs/images/card-100x-dark.png">
-        <img width="100%" alt="BTicino Classe 100X card with an incoming call, the answer and reject buttons, the door and the stair light" src="https://raw.githubusercontent.com/k-the-hidden-hero/bticino_ha_extras/858ed896f52ce407ca0b604c233b0a1b6cb91a47/docs/images/card-100x-ringing.png">
+      <a href="https://github.com/fabioscarparo/ha-nnounce"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabioscarparo/ha-nnounce/main/docs/images/wall-dark.svg">
+        <img width="100%" alt="HA-nnounce cards with voice recording, text-to-speech mode, area shortcuts, the speaker dialog, chime options and quiet hours" src="https://raw.githubusercontent.com/fabioscarparo/ha-nnounce/main/docs/images/wall-light.svg">
+      </picture></a>
+      <br>
+      <b><a href="https://github.com/fabioscarparo/ha-nnounce">HA-nnounce</a></b><br>
+      An announcement card for recording your voice or typing text-to-speech messages and playing
+      them on Home Assistant speakers. It offers area shortcuts, a compact speaker dialog for large
+      homes, chime previews and quiet hours, and ships with the integration, so there is no
+      dashboard resource to add.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fabioscarparo/HomeAssistant-AcegasApsAmga"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabioscarparo/HomeAssistant-AcegasApsAmga/main/docs/images/wall-dark.svg">
+        <img width="100%" alt="AcegasApsAmga cards for electricity by band, waste and TARI, bills and account, water, gas and district heating" src="https://raw.githubusercontent.com/fabioscarparo/HomeAssistant-AcegasApsAmga/main/docs/images/wall-light.svg">
+      </picture></a>
+      <br>
+      <b><a href="https://github.com/fabioscarparo/HomeAssistant-AcegasApsAmga">AcegasApsAmga</a></b><br>
+      Four cards for the integration of the Italian utility: water, gas and district heating
+      meters, electricity by F1, F2 and F3 band, waste and TARI, and bills across every contract.
+      They register with the integration itself, with no dashboard resource to add.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/k-the-hidden-hero/bticino_ha_extras"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k-the-hidden-hero/bticino_ha_extras/main/docs/images/card-100x-dark.png">
+        <img width="100%" alt="BTicino Classe 100X card with an incoming call, the answer and reject buttons, the door and the stair light" src="https://raw.githubusercontent.com/k-the-hidden-hero/bticino_ha_extras/main/docs/images/card-100x-ringing.png">
       </picture></a>
     </td>
     <td width="50%" valign="middle">
-      <b><a href="https://github.com/k-the-hidden-hero/bticino_intercom">BTicino Intercom</a></b>
+      <b><a href="https://github.com/k-the-hidden-hero/bticino_intercom">BTicino Intercom</a></b><br>
       A Classe 100X card for the BTicino Intercom integration, featuring WebRTC video and two-way
       audio, a call log and a door button. Its interface is designed to sit naturally alongside
       Home Assistant's native cards. The card is now included in the latest release, following its addition through the
