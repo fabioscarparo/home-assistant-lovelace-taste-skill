@@ -120,6 +120,32 @@ Home Assistant theme.
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/fabioscarparo/ha-arpav-meteo"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabioscarparo/ha-arpav-meteo/main/docs/images/wall-dark.svg">
+        <img width="100%" alt="ARPA Veneto Meteo cards with weather, forecasts, radar, air quality, pollen, hydrology, snow and avalanches, and alerts" src="https://raw.githubusercontent.com/fabioscarparo/ha-arpav-meteo/main/docs/images/wall-light.svg">
+      </picture></a>
+      <br>
+      <b><a href="https://github.com/fabioscarparo/ha-arpav-meteo">ARPA Veneto Meteo</a></b><br>
+      A weather card for the ARPA Veneto integration, with current conditions, daily and
+      twice-daily forecasts, radar, the textual bulletin, alerts, air quality, pollen, hydrology,
+      snow and avalanches. Every section can be turned on or off in the visual editor, and the
+      card ships with the integration, so there is no dashboard resource to add.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fabioscarparo/dreame-vacuum-card"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabioscarparo/dreame-vacuum-card/main/images/wall-dark.svg">
+        <img width="100%" alt="Dreame Vacuum Card docked, cleaning, with error alerts, zone editing, ordered rooms, mop drying, and the station, maintenance and cleaning sheets" src="https://raw.githubusercontent.com/fabioscarparo/dreame-vacuum-card/main/images/wall-light.svg">
+      </picture></a>
+      <br>
+      <b><a href="https://github.com/fabioscarparo/dreame-vacuum-card">Dreame Vacuum Card</a></b><br>
+      A card for Dreame robot vacuums on the Dreame Vacuum integration, built around an
+      interactive vector map with rooms, zones, obstacles and the live cleaning path. It adds
+      context-aware quick settings, a remote control and sheets for the station, maintenance and
+      history, showing only what the robot supports. Distributed as a HACS plugin.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/k-the-hidden-hero/bticino_ha_extras"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k-the-hidden-hero/bticino_ha_extras/main/docs/images/card-100x-dark.png">
         <img width="100%" alt="BTicino Classe 100X card with an incoming call, the answer and reject buttons, the door and the stair light" src="https://raw.githubusercontent.com/k-the-hidden-hero/bticino_ha_extras/main/docs/images/card-100x-ringing.png">
