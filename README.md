@@ -146,6 +146,32 @@ Home Assistant theme.
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/fabioscarparo/cielo-weather-card"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabioscarparo/cielo-weather-card/main/images/wall-dark.svg">
+        <img width="100%" alt="Cielo Weather Card across nine cities and weather conditions: sunset in Rome, snowfall in Oslo, night in Tokyo, storms in Singapore and New York, rain in London, winter light in Reykjavik, summer noon in Sydney and polar night in Longyearbyen" src="https://raw.githubusercontent.com/fabioscarparo/cielo-weather-card/main/images/wall-light.svg">
+      </picture></a>
+      <br>
+      <b><a href="https://github.com/fabioscarparo/cielo-weather-card">Cielo Weather Card</a></b><br>
+      A WebGL weather card for any Home Assistant weather entity, rendering a live sky with
+      volumetric clouds, astronomical sun and moon tracking, stars and weather effects. Scrub
+      through the hourly temperature curve or daily forecast to shift the scene, or switch to a
+      full-screen wall panel kiosk layout. Distributed as a HACS plugin.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fabioscarparo/HomeAssistant-Alperia"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabioscarparo/HomeAssistant-Alperia/main/docs/images/wall-dark.svg">
+        <img width="100%" alt="Alperia cards showing live bill estimation, ARERA cost breakdown, bill simulator, supply status with overdue alert, 12-month bills chart, F1/F2/F3 meter readings, compact cards and offline state" src="https://raw.githubusercontent.com/fabioscarparo/HomeAssistant-Alperia/main/docs/images/wall-light.svg">
+      </picture></a>
+      <br>
+      <b><a href="https://github.com/fabioscarparo/HomeAssistant-Alperia">Alperia</a></b><br>
+      Two cards for the Italian electricity utility integration: a supply card with F1, F2 and
+      F3 consumption, meter readings, 12-month bill history and overdue alerts, and a live
+      monthly bill estimator with ARERA cost breakdown and simulator. Both ship with the
+      integration, so there is no dashboard resource to add.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/k-the-hidden-hero/bticino_ha_extras"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k-the-hidden-hero/bticino_ha_extras/main/docs/images/card-100x-dark.png">
         <img width="100%" alt="BTicino Classe 100X card with an incoming call, the answer and reject buttons, the door and the stair light" src="https://raw.githubusercontent.com/k-the-hidden-hero/bticino_ha_extras/main/docs/images/card-100x-ringing.png">
