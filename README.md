@@ -203,8 +203,7 @@ Home Assistant theme.
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabioscarparo/ha-unipolmove/main/docs/images/wall-dark.svg">
         <img width="100%" alt="UnipolMove cards with the monthly spend chart, vehicle filters, compact layouts, unpaid invoice and anomaly alerts, and the transits, devices and invoices sheets" src="https://raw.githubusercontent.com/fabioscarparo/ha-unipolmove/main/docs/images/wall-light.svg">
       </picture></a>
-    </td>
-    <td width="50%" valign="middle">
+      <br>
       <b><a href="https://github.com/fabioscarparo/ha-unipolmove">UnipolMove</a></b><br>
       A card for the integration of the Italian electronic toll service. An interactive chart
       shows spend, transits and invoices, with filters for each vehicle, configurable metric tiles
