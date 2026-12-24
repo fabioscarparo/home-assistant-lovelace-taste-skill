@@ -62,13 +62,13 @@ Home Assistant theme.
     <td width="50%" valign="top">
       <a href="https://github.com/fabioscarparo/bosch-homeconnect-cards"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabioscarparo/bosch-homeconnect-cards/main/images/wall-dark.svg">
-        <img width="100%" alt="Washer, dryer, dishwasher, oven and induction hob cards" src="https://raw.githubusercontent.com/fabioscarparo/bosch-homeconnect-cards/main/images/wall-light.svg">
+        <img width="100%" alt="Washer, dryer, dishwasher, oven, microwave, induction hob, hood and coffee machine cards" src="https://raw.githubusercontent.com/fabioscarparo/bosch-homeconnect-cards/main/images/wall-light.svg">
       </picture></a>
       <br>
       <b><a href="https://github.com/fabioscarparo/bosch-homeconnect-cards">Bosch Home Connect cards</a></b><br>
       A set of cards for Bosch and Siemens appliances connected through Home Connect Local,
       distributed as a HACS plugin. It includes dedicated interfaces for washers, dryers,
-      dishwashers, ovens and induction hobs.
+      dishwashers, ovens, induction hobs, hoods and coffee machines.
     </td>
   </tr>
   <tr>
