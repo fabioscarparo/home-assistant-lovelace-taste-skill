@@ -176,13 +176,25 @@ Home Assistant theme.
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k-the-hidden-hero/bticino_ha_extras/main/docs/images/card-100x-dark.png">
         <img width="100%" alt="BTicino Classe 100X card with an incoming call, the answer and reject buttons, the door and the stair light" src="https://raw.githubusercontent.com/k-the-hidden-hero/bticino_ha_extras/main/docs/images/card-100x-ringing.png">
       </picture></a>
-    </td>
-    <td width="50%" valign="middle">
+      <br>
       <b><a href="https://github.com/k-the-hidden-hero/bticino_intercom">BTicino Intercom</a></b><br>
       A Classe 100X card for the BTicino Intercom integration, featuring WebRTC video and two-way
       audio, a call log and a door button. Its interface is designed to sit naturally alongside
       Home Assistant's native cards. The card is now included in the latest release, following its addition through the
       integration's <a href="https://github.com/k-the-hidden-hero/bticino_ha_extras/pull/12">companion repository</a>.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/thomasgregg/oralb-ha"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thomasgregg/oralb-ha/v0.9.0/docs/images/card/wall-dark.svg">
+        <img width="100%" alt="Oral-B Live cards with the live brushing timer, the pressure warning, the last session with 30-day history, and the compact layout while brushing, idle and charging" src="https://raw.githubusercontent.com/thomasgregg/oralb-ha/v0.9.0/docs/images/card/wall-light.svg">
+      </picture></a>
+      <br>
+      <b><a href="https://github.com/thomasgregg/oralb-ha">Oral-B Live</a></b><br>
+      A card for Oral-B iO toothbrushes on the Oral-B Live integration, with a live brushing
+      timer and pacer, pressure feedback, a recap of the last session and an interactive 7 or
+      30-day history, in a full or compact layout. It was
+      <a href="https://github.com/thomasgregg/oralb-ha/pull/85">contributed</a> to the integration
+      and ships with it, so there is no dashboard resource to add.
     </td>
   </tr>
 </table>
