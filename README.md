@@ -211,6 +211,20 @@ Home Assistant theme.
       contract open in a tabbed dialog. It ships with the integration, so there is no dashboard
       resource to add.
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mtheli/toothbrush-card"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabioscarparo/toothbrush-card/e9fa7945022338fc796b81e797d9551982e81dd2/wall-dark.png">
+        <img width="100%" alt="Toothbrush Card on Oral-B, Philips Sonicare, Laifen, Xiaomi, Oclean and quip brushes, with live brushing, a high-pressure warning, the last seven days, charging and session recaps" src="https://raw.githubusercontent.com/fabioscarparo/toothbrush-card/e9fa7945022338fc796b81e797d9551982e81dd2/wall-light.png">
+      </picture></a>
+      <br>
+      <b><a href="https://github.com/mtheli/toothbrush-card">Toothbrush Card</a></b><br>
+      A card for Oral-B, Philips Sonicare, Xiaomi, Laifen, quip and Oclean toothbrushes, with a
+      tooth ring that follows the session, a recap afterwards and the last seven days, depending
+      on what each integration provides. Its native redesign was
+      <a href="https://github.com/mtheli/toothbrush-card/pull/40">contributed</a> to the project
+      and released in <a href="https://github.com/mtheli/toothbrush-card/releases/tag/v0.46.0">v0.46.0</a>.
+      Available in the Home Assistant Marketplace and HACS.
+    </td>
   </tr>
 </table>
 
