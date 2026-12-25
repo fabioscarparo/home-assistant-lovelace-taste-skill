@@ -214,12 +214,10 @@ Home Assistant theme.
     <td width="50%" valign="top">
       <a href="https://github.com/mtheli/toothbrush-card"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mtheli/toothbrush-card/v0.46.0/screenshots/SonicareDark.png">
-        <img width="48%" alt="Toothbrush Card during a session, with the battery, pressure and mode tiles above the tooth ring, the active zone and the timer" src="https://raw.githubusercontent.com/mtheli/toothbrush-card/v0.46.0/screenshots/SonicareBrushing.png">
-      </picture></a>
+        <img width="48%" align="top" alt="Toothbrush Card during a session, with the battery, pressure and mode tiles above the tooth ring, the active zone and the timer" src="https://raw.githubusercontent.com/mtheli/toothbrush-card/v0.46.0/screenshots/SonicareBrushing.png"></picture></a>
       <a href="https://github.com/mtheli/toothbrush-card"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mtheli/toothbrush-card/v0.46.0/screenshots/WeekViewDark.png">
-        <img width="48%" alt="Toothbrush Card between sessions, with the last seven days and the recap of the last session" src="https://raw.githubusercontent.com/mtheli/toothbrush-card/v0.46.0/screenshots/WeekView.png">
-      </picture></a>
+        <img width="48%" align="top" alt="Toothbrush Card between sessions, with the last seven days and the recap of the last session" src="https://raw.githubusercontent.com/mtheli/toothbrush-card/v0.46.0/screenshots/WeekView.png"></picture></a>
       <br>
       <b><a href="https://github.com/mtheli/toothbrush-card">Toothbrush Card</a></b><br>
       A card for Oral-B, Philips Sonicare, Xiaomi, Laifen, quip and Oclean toothbrushes, with a
