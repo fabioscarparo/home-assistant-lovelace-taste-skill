@@ -213,8 +213,12 @@ Home Assistant theme.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/mtheli/toothbrush-card"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabioscarparo/toothbrush-card/e9fa7945022338fc796b81e797d9551982e81dd2/wall-dark.png">
-        <img width="100%" alt="Toothbrush Card on Oral-B, Philips Sonicare, Laifen, Xiaomi, Oclean and quip brushes, with live brushing, a high-pressure warning, the last seven days, charging and session recaps" src="https://raw.githubusercontent.com/fabioscarparo/toothbrush-card/e9fa7945022338fc796b81e797d9551982e81dd2/wall-light.png">
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mtheli/toothbrush-card/v0.46.0/screenshots/SonicareDark.png">
+        <img width="48%" alt="Toothbrush Card during a session, with the battery, pressure and mode tiles above the tooth ring, the active zone and the timer" src="https://raw.githubusercontent.com/mtheli/toothbrush-card/v0.46.0/screenshots/SonicareBrushing.png">
+      </picture></a>
+      <a href="https://github.com/mtheli/toothbrush-card"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mtheli/toothbrush-card/v0.46.0/screenshots/WeekViewDark.png">
+        <img width="48%" alt="Toothbrush Card between sessions, with the last seven days and the recap of the last session" src="https://raw.githubusercontent.com/mtheli/toothbrush-card/v0.46.0/screenshots/WeekView.png">
       </picture></a>
       <br>
       <b><a href="https://github.com/mtheli/toothbrush-card">Toothbrush Card</a></b><br>
